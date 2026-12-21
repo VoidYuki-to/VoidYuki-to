@@ -1,108 +1,57 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" alt="Yuki Yukinoshito / FILya — Python, vanilla web, macOS tooling" width="100%">
+  <img src="./assets/banner-light.svg" alt="Yuki Yukinoshito / FILya — Ufa, Russia" width="100%">
 </picture>
 
-<p>
-  <img alt="Location" src="https://img.shields.io/badge/Ufa,_Russia-online-ff6b81?style=flat-square&labelColor=0b0a0d">
-  <img alt="Focus" src="https://img.shields.io/badge/focus-macOS_tooling-ffb27a?style=flat-square&labelColor=0b0a0d">
-  <a href="https://ru.yummyani.me/users/id93795"><img alt="Yummy Anime" src="https://img.shields.io/badge/Yummy_Anime-id93795-6c5ce7?style=flat-square&labelColor=0b0a0d"></a>
+<p align="center">
+  <a href="#projects">Проекты</a>　 /　 <a href="https://github.com/VoidYuki-to?tab=repositories">Репозитории</a>　 /　 <a href="https://ru.yummyani.me/users/id93795">Аниме и манга</a>
 </p>
 
-## こんにちは · Hello · Привет
+## Привет, я Юки
 
-I'm **Yuki Yukinoshito** — also known as **FILya**. A pseudonym I've carried my whole life, and a name that's official in Japan. I build small, sharp tools: Python scripts, hand-written frontends without frameworks, Minecraft datapacks, and patches that make macOS behave. Linux regular — Void, Arch, Fedora, ALT.
+В сети я **FILya**. Пишу небольшие утилиты для macOS и Linux. Иногда мне хочется видеть Землю со спутника прямо на рабочем столе. Иногда — разобраться, как запустить Windows-игру на Mac с Apple Silicon. В обоих случаях результат можно найти здесь.
 
-No framework loyalty. No build step. Just the thing that solves the problem.
-
-<details open>
-<summary><b>Featured work</b></summary>
-<br>
-
-| Project | What it does | |
-|---|---|---|
-| [**HOI4-DLC-Unlocker-for-macOS**](https://github.com/FILyaKIRya/HOI4-DLC-Unlocker-for-macOS) | DLC unlocker for Hearts of Iron IV on macOS | ★ 19 |
-| [**EAC-with-Apple-Silicon-macOS**](https://github.com/FILyaKIRya/EAC-with-Apple-Silicon-macOS) | Technical write-up: SteamOS in a VM, patched FEX, Proton and Easy Anti-Cheat on Apple Silicon — in 5 languages | docs |
-| [**Xbato-manga-downloader**](https://github.com/FILyaKIRya/Xbato-manga-downloader) | Manga downloader that survives domain changes; bilingual interactive CLI | Python |
-
-</details>
-
-## Stack
-
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</p>
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
-</p>
-<p>
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-0b0a0d?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="Void Linux" src="https://img.shields.io/badge/Void_Linux-47806e?style=for-the-badge&logo=voidlinux&logoColor=white">
-  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white">
-  <img alt="Fedora" src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white">
-  <img alt="ALT Linux" src="https://img.shields.io/badge/ALT_Linux-0b0a0d?style=for-the-badge&logo=linux&logoColor=ffc2d4">
-</p>
-
----
+Для веба предпочитаю чистые HTML, CSS и JavaScript. А в Minecraft мне интереснее всего то, что происходит до первого шага игрока: как генератор создаёт рельеф мира.
 
 <details>
-<summary><b>🇷🇺 Русский</b></summary>
-<br>
+<summary>English · About me</summary>
 
-Меня зовут **Юки Юкиносито**, в сети известен как **FILya** — это псевдоним, с которым я иду по жизни с самого начала, а имя официальное в Японии.
-
-Делаю небольшие острые инструменты: скрипты на Python, фронтенд руками без фреймворков, датапаки для Minecraft и патчи, которые заставляют macOS вести себя как надо. На Linux сижу постоянно — Void, Arch, Fedora, ALT.
-
-**Чем занимаюсь:**
-- Запуск Windows-игр с античитом на Apple Silicon — виртуальная машина со SteamOS, патченный FEX, Proton
-- Утилиты для macOS: от DLC-анлокеров до автоматизации рутины
-- Ванильный веб: HTML, CSS, JS — с анимациями и вниманием к деталям
-- Датапаки Minecraft: собственный worldgen, density functions
-
-**Сейчас [Уфа, Россия]** — но по документам и по духу Япония.
+I'm **Yuki Yukinoshito**, also known as **FILya**. I build small utilities for macOS and Linux, from a satellite wallpaper script to a manga downloader. I also document my experiments with Windows games on Apple Silicon. Outside the terminal, I write vanilla JavaScript and design terrain for Minecraft datapacks.
 
 </details>
 
 <details>
-<summary><b>🇯🇵 日本語</b></summary>
-<br>
+<summary>日本語 · 自己紹介</summary>
 
-**ユキ・ユキノシト** と申します。ネット上では **FILya** の名前で活動しています。これは生涯使っているペンネームで、本名は日本で正式なものです。
-
-小さくて鋭いツールを作るのが好きです。Python のスクリプト、フレームワークを使わない手書きのフロントエンド、Minecraft のデータパック、そして macOS を思い通りに動かすためのパッチ。Linux は Void・Arch・Fedora・ALT を常用しています。
-
-**主な関心:**
-- Apple Silicon でアンチチート付き Windows ゲームを動かすこと — SteamOS の仮想マシン、パッチを当てた FEX、Proton
-- macOS 向けのユーティリティ
-- バニラなウェブ — HTML / CSS / JavaScript を丁寧に
-- Minecraft データパック — 独自のワールド生成
-
-現在は **[ロシア・ウファ]** にいます。
+**ユキ・ユキノシト**です。ネットでは **FILya** という名前で活動しています。気象衛星の画像を壁紙にするスクリプトなど、macOS や Linux 向けの小さなツールを作っています。Apple Silicon で Windows ゲームを動かすために試したことも記録しています。ほかには、フレームワークを使わないウェブ制作や Minecraft の地形生成にも興味があります。
 
 </details>
 
----
+<a id="projects"></a>
 
-## Contribution graph
+## Избранные проекты
+
+| Проект | Что внутри |
+| :--- | :--- |
+| [**Himawari**](https://github.com/VoidYuki-to/Earth-wallpaper-real-time-macOS-Himawari) | Скрипт устанавливает снимки Земли со спутника Himawari-8 как обои в macOS Tahoe. |
+| [**Apple Silicon × SteamOS**](https://github.com/VoidYuki-to/EAC-with-Apple-Silicon-macOS) | На пяти языках описал опыт запуска Windows-игр на Mac через виртуальную машину со SteamOS, FEX и Proton. |
+| [**Xbato**](https://github.com/VoidYuki-to/Xbato-manga-downloader) | Загрузчик манги на Python. При смене домена сайта можно указать новый адрес. Интерфейс на русском и английском. |
+| [**Hearts of Iron IV**](https://github.com/VoidYuki-to/HOI4-DLC-Unlocker-for-macOS) | Утилита для разблокировки дополнений в версии игры для macOS. |
+
+## Моя мастерская
+
+**Скрипты и приложения**　 `Python` `Shell` `Java`  
+**Веб без фреймворков**　 `HTML` `CSS` `JavaScript`  
+**Системы**　 `macOS` `Void Linux` `Arch` `Fedora` `ALT`  
+**Minecraft**　 `Datapacks` `Worldgen` `Density functions`
+
+## За пределами кода
+
+Смотрю аниме и читаю мангу. Свой список веду на [Yummy Anime](https://ru.yummyani.me/users/id93795).
+
+**Есть идея для проекта?** Откройте Issue в соответствующем репозитории. Если нашли ошибку, укажите версию системы и шаги, которые привели к ней.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FILyaKIRya/FILyaKIRya/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FILyaKIRya/FILyaKIRya/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/FILyaKIRya/FILyaKIRya/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VoidYuki-to/VoidYuki-to/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/VoidYuki-to/VoidYuki-to/output/github-contribution-grid-snake.svg" alt="График активности на GitHub" width="100%">
 </picture>
-
-<details>
-<summary><b>Contact</b></summary>
-<br>
-
-GitHub is where I live online — open an issue or a discussion on any repo.
-Anime & manga tracking: [Yummy Anime](https://ru.yummyani.me/users/id93795)
-
-</details>
-
-<p align="right"><sub>© 2026 Yuki Yukinoshito · FILya</sub></p>

@@ -1,51 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="bt">
-  <title id="bt">Yuki Yukinoshito / FILya — Python, vanilla web, macOS tooling</title>
-
-  <defs>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff6b81"/>
-      <stop offset="0.55" stop-color="#ffb27a"/>
-      <stop offset="1" stop-color="#d44a60"/>
-    </linearGradient>
-    <linearGradient id="statGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1b1720"/>
-      <stop offset="1" stop-color="#ff6b81"/>
-    </linearGradient>
-    <linearGradient id="ruleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff6b81"/>
-      <stop offset="1" stop-color="#ffb27a" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="55"/>
-    </filter>
-  </defs>
-
-  <rect width="1200" height="380" fill="#ffffff"/>
-  <circle cx="1015" cy="-30" r="225" fill="#ff6b81" opacity="0.16" filter="url(#softGlow)"/>
-  <circle cx="150" cy="410" r="210" fill="#ffb27a" opacity="0.18" filter="url(#softGlow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="379" fill="none" stroke="#ece7ef"/>
-
-  <text x="80" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" letter-spacing="6" fill="#8b8496">✦ ユキ・ユキノシト</text>
-
-  <text x="80" y="148" font-family="Syne, Inter, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="url(#nameGrad)">Yuki Yukinoshito<tspan fill="#8b8496" font-weight="600"> / FILya</tspan></text>
-
-  <rect x="80" y="170" width="300" height="2" rx="1" fill="url(#ruleGrad)"/>
-
-  <text x="80" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="400" fill="#6b6572">Python <tspan fill="#ff6b81">·</tspan> vanilla web <tspan fill="#ff6b81">·</tspan> macOS tooling</text>
-
-  <g>
-    <text x="80" y="270" font-family="Syne, Inter, sans-serif" font-size="26" font-weight="800" fill="url(#statGrad)">UFA, RU</text>
-    <text x="80" y="292" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="500" letter-spacing="3" fill="#8b8496">CURRENT</text>
-
-    <text x="480" y="270" font-family="Syne, Inter, sans-serif" font-size="26" font-weight="800" fill="url(#statGrad)">BUILDS</text>
-    <text x="480" y="292" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="500" letter-spacing="3" fill="#8b8496">TOOLS</text>
-
-    <text x="820" y="270" font-family="Syne, Inter, sans-serif" font-size="26" font-weight="800" fill="url(#statGrad)">OPEN TO</text>
-    <text x="820" y="292" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="500" letter-spacing="3" fill="#8b8496">COLLAB</text>
-  </g>
-
-  <rect x="0" y="320" width="1200" height="60" fill="#faf7f2"/>
-  <line x1="0" y1="320" x2="1200" y2="320" stroke="#ece7ef"/>
-  <line x1="0" y1="380" x2="1200" y2="380" stroke="#ece7ef"/>
-  <text x="600" y="358" text-anchor="middle" font-family="Syne, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="6" fill="#6b6572">PYTHON <tspan fill="#ff6b81">✦</tspan> LINUX <tspan fill="#ff6b81">✦</tspan> MACOS <tspan fill="#ff6b81">✦</tspan> VANILLA WEB <tspan fill="#ff6b81">✦</tspan> MINECRAFT <tspan fill="#ff6b81">✦</tspan> JAVA</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Arial,sans-serif">
+<defs><linearGradient id="sky" x2=".9" y2=".45"><stop stop-color="#fff6ef"/><stop offset="1" stop-color="#f7ccbd"/></linearGradient><clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="340" fill="url(#sky)"/>
+<circle cx="987" cy="146" r="108" fill="#fa735f"/><circle cx="987" cy="146" r="125" fill="none" stroke="#332342" opacity=".4"/>
+<path fill="#bb89a3" d="M400 340L724 230 795 242 935 109 994 110 1120 212 1200 177V340Z"/>
+<path fill="#fff3ea" d="M862 178L935 109 994 110 1075 176 1001 144 1012 166 971 139 945 166 950 141 901 177 919 148Z"/>
+<path fill="#574064" d="M0 294Q210 352 500 300T808 269L897 288 1080 211 1132 221 1200 196V340H0Z"/>
+<path d="M575 311H990M749 322H1097M936 300H1152" stroke="#fa735f" opacity=".65" stroke-width="2"/>
+<g fill="#332342"><text x="64" y="77" font-size="22" letter-spacing="5">FILya　/　ユキ・ユキノシト</text>
+<text x="60" y="165" font-weight="700" font-size="76" letter-spacing="-3">Yuki Yukinoshito</text>
+<text x="65" y="226" font-family="monospace" font-size="24">@VoidYuki-to　 /　 Ufa, Russia</text></g></g></svg>
